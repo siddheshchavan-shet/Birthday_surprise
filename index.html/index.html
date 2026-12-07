@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise 🎀</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hearts" id="hearts"></div>
+
+    <!-- Welcome Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <span class="tag">A SPECIAL DAY FOR SOMEONE SPECIAL</span>
+
+            <h1>Happy Birthday</h1>
+
+            <h2 id="friendName">Beautiful Friend! 💗</h2>
+
+            <p>Today is all about you. Let's make it memorable!</p>
+
+            <button onclick="startSurprise()">
+                Open Your Surprise 🎁
+            </button>
+        </div>
+
+        <div class="floating-heart">💗</div>
+        <div class="floating-flower">🌸</div>
+
+    </section>
+
+
+    <!-- Birthday Message -->
+    <section class="message" id="message">
+
+        <div class="card">
+            <div class="cake">🎂</div>
+
+            <h2>A Little wish for u 💌</h2>
+
+            <p>
+                Wishing you a day filled with happiness,
+                laughter and beautiful memories.
+                May all your dreams come true.
+                Keep smiling and shining always! 💖
+            </p>
+
+            <button onclick="showLetter()">
+                Read My Special Message 💌
+            </button>
+
+            <div class="letter" id="letter">
+                <h3>Dear Friend 🌷</h3>
+                <p>
+                    You are a wonderful person.
+                    May your life always be full of
+                    happiness, success and positivity.
+                    Thank you for being such a lovely friend.
+                    Have the most amazing birthday!
+                </p>
+                <h3>With Best Wishes 💗</h3>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Photo Gallery -->
+    <section class="gallery" id="gallery">
+
+        <h2>Beautiful Memories 📸</h2>
+        <p>Some moments are worth keeping forever.</p>
+
+        <div class="photos">
+
+            <img src="images/photo1.jpg" alt="Memory 1" onclick="openPhoto(this)">
+            <img src="images/photo2.jpg" alt="Memory 2" onclick="openPhoto(this)">
+            <img src="images/photo3.jpg" alt="Memory 3" onclick="openPhoto(this)">
+            <img src="images/photo4.jpg" alt="Memory 4" onclick="openPhoto(this)">
+
+        </div>
+
+        <div class="lightbox" id="lightbox" onclick="closePhoto()">
+            <span class="close">&times;</span>
+            <img id="largePhoto" src="" alt="Full size memory">
+        </div>
+
+    </section>
+
+
+    <!-- Final Surprise -->
+    <section class="final">
+
+        <div class="final-card">
+
+            <h2>One Last Surprise! 🎀</h2>
+
+            <p>
+                You deserve all the happiness in the world.
+                Keep smiling, keep shining!
+            </p>
+
+            <button onclick="celebrate()">
+                Make a Wish ✨
+            </button>
+
+            <h1 id="finalWish"></h1>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        Made with 💗 just for you.
+        <p>Happy Birthday! 🎂</p>
+    </footer>
+
+    <!-- Optional: add your own audio file -->
+    <audio id="birthdayMusic" src="music/birthday.mp3" loop></audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
